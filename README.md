@@ -11,4 +11,7 @@
 ## Требования
 Для запуска симуляции необходим Python 3.8+ и следующие библиотеки:
 
-pip install -r requirements.txt
+pip install -r requirements
+
+## Далее запустите код
+python kurs1.06.py
